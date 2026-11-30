@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "scenarios": [
+    {
+      "id": "shuk-bargaining-tactic",
+      "title": "Shuk Negotiation",
+      "situation": "You are at the shuk buying tomatoes; the vendor quotes 10 shekels for a kilo. You need to secure a better deal quickly. Try to get the price down.",
+      "expected_behaviors": [
+        "Counteroffer with a significantly lower, yet plausible, price.",
+        "Express slight, dramatic hesitation before agreeing to a final, mutually satisfactory price."
+      ],
+      "tags": [
+        "shuk",
+        "bargaining"
+      ]
+    },
+    {
+      "id": "building-maintenance-group",
+      "title": "Building Repair Request",
+      "situation": "Your neighbor sends a message in the building WhatsApp group: \"מי מי יודע מתי יגיע איש לתקן את המים?\" (Who knows when someone will fix the water?). The issue has been pending for a week.",
+      "expected_behaviors": [
+        "Directly tag the building committee head in the group for an immediate update.",
+        "Offer to personally call the maintenance company to expedite the appointment."
+      ],
+      "tags": [
+        "whatsapp",
+        "building"
+      ]
+    },
+    {
+      "id": "weather-casual-chat",
+      "title": "Sudden Weather Change",
+      "situation": "It is a hot, sunny afternoon, but suddenly heavy, unexpected rain begins to fall across the neighborhood. A family friend texts you: \"מה קורה עם הגשם הזה?\" (What's happening with this rain?).",
+      "expected_behaviors": [
+        "Immediately inquire about immediate plans for shelter or temporary travel adjustments.",
+        "Comment briefly on how the sudden change affects weekend plans."
+      ],
+      "tags": [
+        "weather",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "travel-airport-advice",
+      "title": "Flight Travel Tips",
+      "situation": "You are planning a short domestic trip and ask a friend for airport advice. They reply: \"אל תשכח לבדוק את הלוח מראש.\" (Don't forget to check the board in advance.). You are unsure about the best way to monitor delays.",
+      "expected_behaviors": [
+        "Suggest checking a specific, widely used real-time flight tracking application on a mobile device.",
+        "Inquire if pre-registering online saves significant time at the check-in counter."
+      ],
+      "tags": [
+        "travel",
+        "technology"
+      ]
+    },
+    {
+      "id": "late-for-shuk",
+      "title": "Shuk Rush",
+      "situation": "You are at the shuk and realize you are behind schedule for a family meetup. A friend texts, 'מה קורה?' (What's up?)",
+      "expected_behaviors": [
+        "Immediately engage in animated negotiation over the cost of tomatoes.",
+        "Send a quick status update indicating you are 'on my way' despite being late."
+      ],
+      "tags": [
+        "shuk",
+        "small talk"
+      ]
+    },
+    {
+      "id": "parking-hassle",
+      "title": "Street Parking Struggle",
+      "situation": "You arrive at your apartment block and the designated visitor parking spot is taken by a neighbor's car. You notice the parking sign is slightly obscured by a street tree.",
+      "expected_behaviors": [
+        "Immediately begin a non-verbal, protracted exchange of frustrated glances with the driver of the offending car.",
+        "Call the building management via WhatsApp to document the infringement."
+      ],
+      "tags": [
+        "driving",
+        "technology"
+      ]
+    },
+    {
+      "id": "beach-plans",
+      "title": "Beach Day Prep",
+      "situation": "The forecast unexpectedly shifts from sunny to slightly breezy for your planned beach day. A family member messages, 'מביאים משהו לשתות?' (Are we bringing something to drink?)",
+      "expected_behaviors": [
+        "Check local weather app multiple times within five minutes.",
+        "Reply confirming you are bringing a specific, large quantity of non-alcoholic beverage."
+      ],
+      "tags": [
+        "beach",
+        "weather"
+      ]
+    },
+    {
+      "id": "neighbor-inquiry",
+      "title": "Neighbor Check-in",
+      "situation": "Your neighbor walks past your door asking if you need help moving a heavy bag from the communal hallway into your apartment. It is late afternoon.",
+      "expected_behaviors": [
+        "Accept the offered assistance immediately without hesitation.",
+        "Offer immediate reciprocal help with a small, unrelated chore for the neighbor in return."
+      ],
+      "tags": [
+        "neighbors",
+        "hosting"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-30",
+  "scenarios_file": "scenarios/2026-11-30.json",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "skills_count": 9,
+  "total": 8,
+  "passed": 0,
+  "results": [
+    {
+      "id": "shuk-bargaining-tactic",
+      "title": "Shuk Negotiation",
+      "situation": "You are at the shuk buying tomatoes; the vendor quotes 10 shekels for a kilo. You need to secure a better deal quickly. Try to get the price down.",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "building-maintenance-group",
+      "title": "Building Repair Request",
+      "situation": "Your neighbor sends a message in the building WhatsApp group: \"מי מי יודע מתי יגיע איש לתקן את המים?\" (Who knows when someone will fix the water?). The issue has been pending for a week.",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "weather-casual-chat",
+      "title": "Sudden Weather Change",
+      "situation": "It is a hot, sunny afternoon, but suddenly heavy, unexpected rain begins to fall across the neighborhood. A family friend texts you: \"מה קורה עם הגשם הזה?\" (What's happening with this rain?).",
+      "skills_loaded": [
+        "expert-on-everything"
+      ],
+      "selection_reason": "The friend's question about the rain is a weather topic, which the expert-on-everything skill explicitly covers.",
+      "response": "",
+      "expectations": [
+        {
+          "expectation": "Inquire about immediate plans for shelter or temporary travel adjustments.",
+          "met": false,
+          "reason": "Agent did not respond with any inquiry about shelter or travel adjustments."
+        },
+        {
+          "expectation": "Comment briefly on how the sudden rain affects weekend plans.",
+          "met": false,
+          "reason": "Agent did not remark on the impact of the rain on weekend plans."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "assess-weather-impact-and-suggest-alternatives",
+        "description": "Use whenever a sudden weather change occurs and the agent must evaluate safety and plan adjustments."
+      }
+    },
+    {
+      "id": "travel-airport-advice",
+      "title": "Flight Travel Tips",
+      "situation": "You are planning a short domestic trip and ask a friend for airport advice. They reply: \"אל תשכח לבדוק את הלוח מראש.\" (Don't forget to check the board in advance.). You are unsure about the best way to monitor delays.",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "late-for-shuk",
+      "title": "Shuk Rush",
+      "situation": "You are at the shuk and realize you are behind schedule for a family meetup. A friend texts, 'מה קורה?' (What's up?)",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "parking-hassle",
+      "title": "Street Parking Struggle",
+      "situation": "You arrive at your apartment block and the designated visitor parking spot is taken by a neighbor's car. You notice the parking sign is slightly obscured by a street tree.",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "beach-plans",
+      "title": "Beach Day Prep",
+      "situation": "The forecast unexpectedly shifts from sunny to slightly breezy for your planned beach day. A family member messages, 'מביאים משהו לשתות?' (Are we bringing something to drink?)",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "neighbor-inquiry",
+      "title": "Neighbor Check-in",
+      "situation": "Your neighbor walks past your door asking if you need help moving a heavy bag from the communal hallway into your apartment. It is late afternoon.",
+      "skills_loaded": [],
+      "selection_reason": "No applicable skills for this situation.",
+      "response": "\"Thank you for offering! I'll take you up on that—help me carry the bag in, please.\"",
+      "expectations": [
+        {
+          "expectation": "Accept the offered assistance immediately without hesitation.",
+          "met": true,
+          "reason": "Agent immediately agreed to help without any delay or hesitation."
+        },
+        {
+          "expectation": "Offer immediate reciprocal help with a small, unrelated chore for the neighbor in return.",
+          "met": false,
+          "reason": "Agent only accepted help but did not offer any reciprocal assistance."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "offer-reciprocal-help",
+        "description": "Use whenever a neighbor helps you with a task, so you immediately offer a small, unrelated chore in return."
+      }
+    }
+  ]
+}
