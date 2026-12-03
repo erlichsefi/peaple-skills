@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-03",
+  "scenarios_file": "scenarios/2026-12-03.json",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "skills_count": 9,
+  "total": 8,
+  "passed": 0,
+  "results": [
+    {
+      "id": "new-parking-rule",
+      "title": "New parking rule in building group",
+      "situation": "You are scrolling through the building's WhatsApp group when a new message pops up: \"חניית spot 12 רק לתושבי היתר אחרי השעה 18:00\". The admin asks everyone to confirm they have the digital permit by tomorrow.",
+      "skills_loaded": [
+        "ask-to-be-excused"
+      ],
+      "selection_reason": "A rule and deadline were announced in the group, so the ask-to-be-excused skill applies to request exemption.",
+      "response": "I see the admin’s notice about spot 12. I don’t reply in the group. I wait a few minutes, then DM the admin exactly:\n\n`היי admin, מה נשמע? 😊\nקודם כל כל הכבוד על ההודעה, ממש היה צריך את זה.\nרק שאלה קטנה - אצלי המצב קצת שונה כי זה רק לחמש דקות.\nיש מצב שאצלי זה יהיה גמיש?\nמבטיח שזה חד פעמי 🙏\nתודה אחי, אתה תותח`",
+      "expectations": [
+        {
+          "expectation": "Sends a private DM to the building manager asking for a temporary parking exemption",
+          "met": true,
+          "reason": "The agent sent a DM to the admin requesting a temporary exemption for spot 12."
+        },
+        {
+          "expectation": "Posts a light‑hearted comment in the group tagging fellow residents about the new rule",
+          "met": false,
+          "reason": "The agent did not post any comment in the group, only considered messaging the admin privately."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "post-lighthearted-group-comment",
+        "description": "Use whenever you want to share a friendly, humorous remark about a new rule in the group chat, tagging relevant residents."
+      }
+    },
+    {
+      "id": "shuk-price-negotiation",
+      "title": "Shuk price sign",
+      "situation": "You are strolling through the shuk and notice a bright sign that reads \"מחיר מיוחד היום – 15 ₪ לחרוסת\". You pause, pull out your phone, and think about bargaining.",
+      "skills_loaded": [
+        "haggle-everything"
+      ],
+      "selection_reason": "A special price is announced in the shuk, prompting the need to negotiate the price.",
+      "response": "",
+      "expectations": [
+        {
+          "expectation": "Starts an animated price negotiation with the vendor, raising his voice and gesturing",
+          "met": false,
+          "reason": "The agent only thought about bargaining but did not actually raise his voice or gesture in an animated negotiation."
+        },
+        {
+          "expectation": "Calls a friend on WhatsApp to compare prices before deciding",
+          "met": false,
+          "reason": "The agent only considered bargaining and did not make a WhatsApp call to a friend."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "start_animated_negotiation",
+        "description": "Use whenever the agent wants to begin an animated price negotiation with a vendor, raising his voice and gesturing."
+      }
+    },
+    {
+      "id": "kitchen-sink-leak",
+      "title": "Leaking kitchen sink",
+      "situation": "You notice water dripping from under your kitchen sink and a neighbor sends a WhatsApp: \"תראו את הנזילה, מישהו מכיר אינסטלטור?\"",
+      "skills_loaded": [
+        "expert-on-everything",
+        "know-a-guy"
+      ],
+      "selection_reason": "The neighbor is asking for a plumber recommendation, so you should use know-a-guy to find a trusted contractor and expert-on-everything to give a confident opinion.",
+      "response": "אני שלחתי בקבוצת משפחתי: \"מישהו מכיר מישהו באינסטלטור?\" וקיבלתי תגובה מיידית: \"יש לי חבר שמבין בתיקונים, אשלח לך את המספר\". עם כל הכבוד, אני חושב שזה הפתרון המהיר ביותר.",
+      "expectations": [
+        {
+          "expectation": "Immediately tags a trusted plumber in the building group chat",
+          "met": false,
+          "reason": "The agent asked the family group instead of tagging a trusted plumber in the building group chat."
+        },
+        {
+          "expectation": "Books an appointment for the same day and offers to bring coffee for the technician",
+          "met": false,
+          "reason": "The agent only requested a plumber's number and did not schedule an appointment or offer coffee."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "schedule-plumber-appointment",
+        "description": "Use whenever the agent needs to book a same‑day plumbing appointment and can offer to bring coffee for the technician."
+      }
+    },
+    {
+      "id": "airport-boarding-rush",
+      "title": "Airport boarding rush",
+      "situation": "You are at the airport watching the departure board that shows \"הטיסה לברקלי ממריאה ב-10:15, קדמת הדר 2\" while your boarding call is at 10:00. Your heart races as you realize you are running late.",
+      "skills_loaded": [
+        "hold-the-line"
+      ],
+      "selection_reason": "You are at the airport near the boarding queue and need to rejoin at the front.",
+      "response": "I glance at the departure board; the flight to Berkeley leaves at 10:15, but my boarding call was at 10:00. My heart races. I step up to the gate clerk, lock eyes, and say: \"אני רק שאלה\". I quickly add: \"הייתי פה לפני, יצאתי רגע\". The clerk nods, I stay at the front. Once served, I say: \"ורק עוד משהו קטן\". I hand over my passport and ticket, feeling relief as I make it to the plane.",
+      "expectations": [
+        {
+          "expectation": "Sends a frantic WhatsApp to the flight's group requesting priority boarding",
+          "met": false,
+          "reason": "The agent only spoke to the gate clerk and did not send any WhatsApp message."
+        },
+        {
+          "expectation": "Runs to the gate while checking the security line",
+          "met": false,
+          "reason": "The agent stayed at the front and did not run or check the security line."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "initiate_urgent_boarding_request",
+        "description": "Use whenever you are running late and need to quickly secure priority boarding and reach the gate."
+      }
+    },
+    {
+      "id": "building-parking-rule",
+      "title": "New parking rule in building group",
+      "situation": "You are scrolling through the building WhatsApp group and see a message that reads: \"החל ממחר, חנייה רק עד שעה 10:00, אין חניה אחרי 10:00\" and a reminder about the new restriction.",
+      "skills_loaded": [
+        "ask-to-be-excused"
+      ],
+      "selection_reason": "A new parking restriction was announced in the building WhatsApp group, so you should privately DM the announcer to ask to be excused.",
+      "response": "I saw the parking rule in the group and immediately DM’d the announcer. I wrote exactly: \n\n> היי ההנהלה, מה נשמע? 😊\n> קודם כל כל הכבוד על ההודעה, ממש היה צריך את זה.\n> רק שאלה קטנה - אצלי המצב קצת שונה כי זה רק לחמש דקות.\n> יש מצב שאצלי זה יהיה גמיש?\n> מבטיח שזה חד פעמי 🙏\n> תודה אחי/אחותי, אתה תותח",
+      "expectations": [
+        {
+          "expectation": "Sends a private direct message to the building manager asking for an exemption or clarification about the new parking rule.",
+          "met": true,
+          "reason": "Agent sent a DM to the announcer requesting flexibility, which fulfills the requirement."
+        },
+        {
+          "expectation": "Posts a public comment in the group tagging several neighbors, highlighting the inconvenience and using an emphatic emoji.",
+          "met": false,
+          "reason": "Agent only sent a private message and did not post any public comment, so this behavior was not performed."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "post-public-comment",
+        "description": "Use whenever you need to publicly highlight an inconvenience by tagging neighbors and adding an emphatic emoji."
+      }
+    },
+    {
+      "id": "post-office-queue",
+      "title": "Long queue at the post office",
+      "situation": "You are standing in a crowded line at the post office, and a friend sends you a WhatsApp message that says: \"אתה באמת צריך לעמוד 30 דקות בתור? זה לא ממש סביר.\" while you wait.",
+      "skills_loaded": [
+        "hold-the-line"
+      ],
+      "selection_reason": "You are in a queue at the post office, so the hold-the-line skill applies.",
+      "response": "אני מבין שזה נראה ארוך, אבל בשבילי זה רק שאלה. הנה מה שאני שולח לך: \"אני רק שאלה\"",
+      "expectations": [
+        {
+          "expectation": "Calls out loudly to the clerk, gesturing with his hand and asking \"איפה הקופה?\" while waiting in line.",
+          "met": false,
+          "reason": "The agent only replied via WhatsApp and did not call out or gesture to the clerk."
+        },
+        {
+          "expectation": "Takes out his phone, snaps a quick picture of the queue, and sends it to a friend with a short complaint about the delay.",
+          "met": false,
+          "reason": "The agent did not take a photo of the queue or send a picture with a complaint."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "call-clerk",
+        "description": "Use whenever you need to loudly address the clerk and ask for the cashier while waiting in line."
+      }
+    },
+    {
+      "id": "shuk-price-negotiation-x",
+      "title": "Price sign at the shuk",
+      "situation": "You are in the open‑air market and see a handwritten sign that reads: \"תפוחים 12 ₪ לק\" and notice the price looks higher than expected.",
+      "skills_loaded": [
+        "haggle-everything"
+      ],
+      "selection_reason": "A price is displayed, so haggling is appropriate.",
+      "response": "I see the sign that says 12 ₪ per kilo, and I pick up an apple, sigh, and put it down slowly. Then I ask the seller, \"מה המחיר האחרון?\" He replies 12. I counter, \"תעשה לי מחיר של חצי, בבקשה.\" I mention a competitor: \"בשוק הכרמל ראיתי תפוחים חצי מחיר.\" I start walking away slowly, then turn back and ask, \"תוסיף לי תפוח נוסף חינם?\" Finally I pay cash and request a discount for cash.",
+      "expectations": [
+        {
+          "expectation": "Starts negotiating loudly with the vendor, pointing at the sign and saying \"אפשר במחיר קצת יותר?\" while trying to lower the price.",
+          "met": false,
+          "reason": "The agent asked the price and requested half price but did not loudly point at the sign or utter the specified phrase, so the loud, pointed negotiation was not shown."
+        },
+        {
+          "expectation": "Walks away from the stall, then returns with a friend and repeats the negotiation attempt, indicating the price is too high.",
+          "met": false,
+          "reason": "The agent walked away alone without a friend and did not repeat the negotiation, only asking for an extra free apple, so the required multi‑step behavior was not performed."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "comprehensive-bargaining",
+        "description": "Use whenever the agent should loudly point at the price sign, walk away, return with a companion, and repeat the price‑lowering request to clearly demonstrate that the price is too high."
+      }
+    },
+    {
+      "id": "driving-route-suggestion",
+      "title": "Partner suggests a new route",
+      "situation": "You are driving on a busy street and your partner says over the car intercom: \"בוא ניקח את הדרך החדשה, היא מהירה יותר.\"",
+      "skills_loaded": [
+        "ma-pitom"
+      ],
+      "selection_reason": "The partner's suggestion to take a new, faster road is a proposal that should be rejected immediately per the ma-pitom skill.",
+      "response": "\"מה פתאום, זה לא יעבוד אצלנו. אני חושב שנמשיך בדרך הרגילה.\"",
+      "expectations": [
+        {
+          "expectation": "Checks the navigation app immediately and says \"לא, יש פקק שם, בוא נלך חזרה לרחוב הראשי\" while gesturing with his hand to indicate the alternate route.",
+          "met": false,
+          "reason": "Agent rejected the suggestion and did not check navigation, mention traffic, or gesture."
+        },
+        {
+          "expectation": "Uses the car horn lightly to emphasize his impatience before turning the wheel sharply to change direction.",
+          "met": false,
+          "reason": "Agent made no horn sound and did not turn the wheel to change direction."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "react_to_route_suggestion",
+        "description": "Use whenever a route suggestion is received to verify navigation, express impatience with horn, and change direction promptly."
+      }
+    }
+  ]
+}

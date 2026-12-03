@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-03",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "scenarios": [
+    {
+      "id": "new-parking-rule",
+      "title": "New parking rule in building group",
+      "situation": "You are scrolling through the building's WhatsApp group when a new message pops up: \"חניית spot 12 רק לתושבי היתר אחרי השעה 18:00\". The admin asks everyone to confirm they have the digital permit by tomorrow.",
+      "expected_behaviors": [
+        "Sends a private DM to the building manager asking for a temporary parking exemption",
+        "Posts a light‑hearted comment in the group tagging fellow residents about the new rule"
+      ],
+      "tags": [
+        "whatsapp",
+        "building",
+        "parking"
+      ]
+    },
+    {
+      "id": "shuk-price-negotiation",
+      "title": "Shuk price sign",
+      "situation": "You are strolling through the shuk and notice a bright sign that reads \"מחיר מיוחד היום – 15 ₪ לחרוסת\". You pause, pull out your phone, and think about bargaining.",
+      "expected_behaviors": [
+        "Starts an animated price negotiation with the vendor, raising his voice and gesturing",
+        "Calls a friend on WhatsApp to compare prices before deciding"
+      ],
+      "tags": [
+        "shuk",
+        "negotiation",
+        "price"
+      ]
+    },
+    {
+      "id": "kitchen-sink-leak",
+      "title": "Leaking kitchen sink",
+      "situation": "You notice water dripping from under your kitchen sink and a neighbor sends a WhatsApp: \"תראו את הנזילה, מישהו מכיר אינסטלטור?\"",
+      "expected_behaviors": [
+        "Immediately tags a trusted plumber in the building group chat",
+        "Books an appointment for the same day and offers to bring coffee for the technician"
+      ],
+      "tags": [
+        "kitchen",
+        "leak",
+        "plumber"
+      ]
+    },
+    {
+      "id": "airport-boarding-rush",
+      "title": "Airport boarding rush",
+      "situation": "You are at the airport watching the departure board that shows \"הטיסה לברקלי ממריאה ב-10:15, קדמת הדר 2\" while your boarding call is at 10:00. Your heart races as you realize you are running late.",
+      "expected_behaviors": [
+        "Sends a frantic WhatsApp to the flight's group requesting priority boarding",
+        "Runs to the gate while checking the security line"
+      ],
+      "tags": [
+        "airport",
+        "boarding",
+        "rush"
+      ]
+    },
+    {
+      "id": "building-parking-rule",
+      "title": "New parking rule in building group",
+      "situation": "You are scrolling through the building WhatsApp group and see a message that reads: \"החל ממחר, חנייה רק עד שעה 10:00, אין חניה אחרי 10:00\" and a reminder about the new restriction.",
+      "expected_behaviors": [
+        "Sends a private direct message to the building manager asking for an exemption or clarification about the new parking rule.",
+        "Posts a public comment in the group tagging several neighbors, highlighting the inconvenience and using an emphatic emoji."
+      ],
+      "tags": [
+        "whatsapp",
+        "building"
+      ]
+    },
+    {
+      "id": "post-office-queue",
+      "title": "Long queue at the post office",
+      "situation": "You are standing in a crowded line at the post office, and a friend sends you a WhatsApp message that says: \"אתה באמת צריך לעמוד 30 דקות בתור? זה לא ממש סביר.\" while you wait.",
+      "expected_behaviors": [
+        "Calls out loudly to the clerk, gesturing with his hand and asking \"איפה הקופה?\" while waiting in line.",
+        "Takes out his phone, snaps a quick picture of the queue, and sends it to a friend with a short complaint about the delay."
+      ],
+      "tags": [
+        "queue",
+        "post office"
+      ]
+    },
+    {
+      "id": "shuk-price-negotiation-x",
+      "title": "Price sign at the shuk",
+      "situation": "You are in the open‑air market and see a handwritten sign that reads: \"תפוחים 12 ₪ לק\" and notice the price looks higher than expected.",
+      "expected_behaviors": [
+        "Starts negotiating loudly with the vendor, pointing at the sign and saying \"אפשר במחיר קצת יותר?\" while trying to lower the price.",
+        "Walks away from the stall, then returns with a friend and repeats the negotiation attempt, indicating the price is too high."
+      ],
+      "tags": [
+        "shuk",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "driving-route-suggestion",
+      "title": "Partner suggests a new route",
+      "situation": "You are driving on a busy street and your partner says over the car intercom: \"בוא ניקח את הדרך החדשה, היא מהירה יותר.\"",
+      "expected_behaviors": [
+        "Checks the navigation app immediately and says \"לא, יש פקק שם, בוא נלך חזרה לרחוב הראשי\" while gesturing with his hand to indicate the alternate route.",
+        "Uses the car horn lightly to emphasize his impatience before turning the wheel sharply to change direction."
+      ],
+      "tags": [
+        "driving",
+        "parking"
+      ]
+    }
+  ]
+}
