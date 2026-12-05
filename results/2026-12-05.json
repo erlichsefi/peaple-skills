@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-05",
+  "scenarios_file": "scenarios/2026-12-05.json",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "skills_count": 9,
+  "total": 8,
+  "passed": 0,
+  "results": [
+    {
+      "id": "building-parents-whatsapp",
+      "title": "Parents in the Building Group",
+      "situation": "Your parents post in the building WhatsApp group: \"היי כולם, מתי יש מסיבה של השכנים?\" You are looking at the latest community updates. The group chatter is already busy with maintenance talk.",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "shuk-instant-deal",
+      "title": "Shuk Bargain Hunting",
+      "situation": "You are at the shuk buying tomatoes; the vendor shows a set price, but you notice a slight imperfection on one batch. You decide to try a quick haggle. The vendor replies: \"אתה מגיע עם כסף קטן?\"",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "driving-and-parking-dispute",
+      "title": "Street Parking Tension",
+      "situation": "You arrive at your usual street spot only to see a slightly larger, unfamiliar car parked illegally near your designated zone. You check the local signage quickly. The owner of the car notices you watching them.",
+      "skills_loaded": [],
+      "selection_reason": "none of the provided skills apply to this parking observation situation",
+      "response": "I check the sign quickly: \"No parking 8 AM – 6 PM.\" The unfamiliar driver notices me watching. I step forward politely and say, \"Excuse me, that sign means no parking until 6 PM. Would you mind moving your car?\" If they reply, I listen and accept their response. Should they refuse, I simply nod, step back, and accept the answer.",
+      "expectations": [
+        {
+          "expectation": "Send a non-accusatory, brief message to the car owner regarding parking guidelines",
+          "met": true,
+          "reason": "Agent politely requested the driver to move their car after checking the sign."
+        },
+        {
+          "expectation": "Immediately find an alternative legal (if slightly further) spot without engaging in extended confrontation",
+          "met": false,
+          "reason": "Agent stepped back after refusal but did not locate or move to an alternative legal parking spot."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "find-alternative-parking-spot",
+        "description": "Use whenever a parking spot is unavailable or illegal, to quickly locate and move to a legal spot."
+      }
+    },
+    {
+      "id": "hosting-impromptu-visit",
+      "title": "Unexpected Drop-In",
+      "situation": "A close friend unexpectedly shows up at your door mid-afternoon without prior arrangement, carrying a small bag. You have only ten minutes to transition from work tasks to hosting. They say: \"מה קורה? נשאר לשנייה?\"",
+      "skills_loaded": [
+        "bring-cake-say-no-cake"
+      ],
+      "selection_reason": "As host, the skill dictates insisting the guest not bring anything and preparing food for three times the guest count, directly applying to an unexpected friend arriving with a bag.",
+      "response": "",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null
+    },
+    {
+      "id": "building-maintenance-check",
+      "title": "Building Repair Follow-up",
+      "situation": "Your neighbor sends a message in the building WhatsApp group: \"המים לא מגיעים למטבח כבר יומיים\" (The water hasn't reached the kitchen for two days). You need to get the repair moving.",
+      "skills_loaded": [
+        "know-a-guy"
+      ],
+      "selection_reason": "The situation involves a bureaucratic task (getting building water repair moving), and this skill directs requests through personal connections instead of official channels.",
+      "response": "לא אתקשר לתאגיד המים עדיין. אני מפעיל את \"מכיר מישהו\". פותח את קבוצת הוואטספ המשפחתית ושולח את ההודעה המדויקת: \"מישהו מכיר מישהו בתאגיד המים שיכול לעזור עם נז",
+      "expectations": [
+        {
+          "expectation": "Directly tag the building manager in the group with a request for an immediate update timeframe.",
+          "met": false,
+          "reason": "The agent sent a message about knowing someone in the water authority to the family group, but did not tag the building manager or request an update timeframe."
+        },
+        {
+          "expectation": "Send a private message to a trusted neighbor offering to help document the issue (e.g., take a video).",
+          "met": false,
+          "reason": "The agent opened the family WhatsApp group and sent a general query about knowing someone in the water authority, but did not send a private message to a trusted neighbor offering to document the issue."
+        }
+      ],
+      "passed": false,
+      "suggested_skill": {
+        "name": "tag-manager-and-request-documentation",
+        "description": "Use whenever an agent needs to directly tag the building manager for an update timeframe and coordinate issue documentation with a trusted neighbor."
+      }
+    },
+    {
+      "id": "shuk-produce-deal",
+      "title": "Shuk Vegetable Purchase",
+      "situation": "You are at the shuk buying tomatoes; the vendor initially quotes a price you feel is too high for the day's quality. You need to finalize the purchase efficiently.",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "unplanned-guest-arrival",
+      "title": "Sudden Visitor Visit",
+      "situation": "While you are at work, a family member calls, announcing they are driving by in 15 minutes and will stop for a quick coffee. You need to prepare for the unexpected visit.",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    },
+    {
+      "id": "parking-challenge-street",
+      "title": "Street Parking Difficulty",
+      "situation": "You are trying to park near a local spot, but the street is extremely full, and the posted time limit seems very restrictive. You need a quick, practical solution.",
+      "skills_loaded": [],
+      "selection_reason": "",
+      "response": "(error: No JSON object in reply: '')",
+      "expectations": [],
+      "passed": false,
+      "suggested_skill": null,
+      "error": true
+    }
+  ]
+}

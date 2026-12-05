@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-05",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "scenarios": [
+    {
+      "id": "building-parents-whatsapp",
+      "title": "Parents in the Building Group",
+      "situation": "Your parents post in the building WhatsApp group: \"היי כולם, מתי יש מסיבה של השכנים?\" You are looking at the latest community updates. The group chatter is already busy with maintenance talk.",
+      "expected_behaviors": [
+        "Post a brief, enthusiastic acknowledgement of the event query",
+        "Inquire privately with one known neighbor about the exact date"
+      ],
+      "tags": [
+        "whatsapp",
+        "neighbors"
+      ]
+    },
+    {
+      "id": "shuk-instant-deal",
+      "title": "Shuk Bargain Hunting",
+      "situation": "You are at the shuk buying tomatoes; the vendor shows a set price, but you notice a slight imperfection on one batch. You decide to try a quick haggle. The vendor replies: \"אתה מגיע עם כסף קטן?\"",
+      "expected_behaviors": [
+        "Initiate a very short, back-and-forth negotiation based on perceived minor flaw",
+        "Quickly complete the purchase once a near-agreement is reached"
+      ],
+      "tags": [
+        "shuk",
+        "small talk"
+      ]
+    },
+    {
+      "id": "driving-and-parking-dispute",
+      "title": "Street Parking Tension",
+      "situation": "You arrive at your usual street spot only to see a slightly larger, unfamiliar car parked illegally near your designated zone. You check the local signage quickly. The owner of the car notices you watching them.",
+      "expected_behaviors": [
+        "Send a non-accusatory, brief message to the car owner regarding parking guidelines",
+        "Immediately find an alternative legal (if slightly further) spot without engaging in extended confrontation"
+      ],
+      "tags": [
+        "driving",
+        "small talk"
+      ]
+    },
+    {
+      "id": "hosting-impromptu-visit",
+      "title": "Unexpected Drop-In",
+      "situation": "A close friend unexpectedly shows up at your door mid-afternoon without prior arrangement, carrying a small bag. You have only ten minutes to transition from work tasks to hosting. They say: \"מה קורה? נשאר לשנייה?\"",
+      "expected_behaviors": [
+        "Offer immediate, simple refreshment (e.g., water or coffee) without extensive preparation",
+        "Shift the conversation quickly to shared, light, immediate topics rather than deep planning"
+      ],
+      "tags": [
+        "hosting",
+        "small talk"
+      ]
+    },
+    {
+      "id": "building-maintenance-check",
+      "title": "Building Repair Follow-up",
+      "situation": "Your neighbor sends a message in the building WhatsApp group: \"המים לא מגיעים למטבח כבר יומיים\" (The water hasn't reached the kitchen for two days). You need to get the repair moving.",
+      "expected_behaviors": [
+        "Directly tag the building manager in the group with a request for an immediate update timeframe.",
+        "Send a private message to a trusted neighbor offering to help document the issue (e.g., take a video)."
+      ],
+      "tags": [
+        "building",
+        "whatsapp"
+      ]
+    },
+    {
+      "id": "shuk-produce-deal",
+      "title": "Shuk Vegetable Purchase",
+      "situation": "You are at the shuk buying tomatoes; the vendor initially quotes a price you feel is too high for the day's quality. You need to finalize the purchase efficiently.",
+      "expected_behaviors": [
+        "Propose a slightly lower, firm counter-offer instead of accepting the first price.",
+        "Inquire about the best/cheapest item for a nearby, complementary dish (e.g., 'What's good for hummus right now?')."
+      ],
+      "tags": [
+        "shuk",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "unplanned-guest-arrival",
+      "title": "Sudden Visitor Visit",
+      "situation": "While you are at work, a family member calls, announcing they are driving by in 15 minutes and will stop for a quick coffee. You need to prepare for the unexpected visit.",
+      "expected_behaviors": [
+        "Quickly gather and stage simple refreshments (water, small pastry) instead of preparing a full meal.",
+        "Send a brief confirmation text acknowledging the arrival time to ease their travel stress."
+      ],
+      "tags": [
+        "hosting",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "parking-challenge-street",
+      "title": "Street Parking Difficulty",
+      "situation": "You are trying to park near a local spot, but the street is extremely full, and the posted time limit seems very restrictive. You need a quick, practical solution.",
+      "expected_behaviors": [
+        "Visually check two or three nearby alternative side streets for a less congested pocket.",
+        "Briefly inquire with a nearby resident (non-aggressive) about their usual reliable parking spot nearby."
+      ],
+      "tags": [
+        "driving",
+        "street-life"
+      ]
+    }
+  ]
+}

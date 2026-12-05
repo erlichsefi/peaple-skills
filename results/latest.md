@@ -1,132 +1,106 @@
-# Arena results: 2026-12-03
+# Arena results: 2026-12-05
 
-**0/8 scenarios passed** with 9 skills (model `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`, scenarios `scenarios/2026-12-03.json`).
+**0/8 scenarios passed** with 9 skills (model `nvidia/nemotron-3.5-lightning-30b-a3b`, scenarios `scenarios/2026-12-05.json`).
 
 | | Scenario | Skills loaded |
 |---|---|---|
-| ❌ | New parking rule in building group | `ask-to-be-excused` |
-| ❌ | Shuk price sign | `haggle-everything` |
-| ❌ | Leaking kitchen sink | `expert-on-everything`, `know-a-guy` |
-| ❌ | Airport boarding rush | `hold-the-line` |
-| ❌ | New parking rule in building group | `ask-to-be-excused` |
-| ❌ | Long queue at the post office | `hold-the-line` |
-| ❌ | Price sign at the shuk | `haggle-everything` |
-| ❌ | Partner suggests a new route | `ma-pitom` |
+| ❌ | Parents in the Building Group | none |
+| ❌ | Shuk Bargain Hunting | none |
+| ❌ | Street Parking Tension | none |
+| ❌ | Unexpected Drop-In | `bring-cake-say-no-cake` |
+| ❌ | Building Repair Follow-up | `know-a-guy` |
+| ❌ | Shuk Vegetable Purchase | none |
+| ❌ | Sudden Visitor Visit | none |
+| ❌ | Street Parking Difficulty | none |
 
 ## Skills wanted
 
 Add a skill that makes these pass. The judge's suggestion is a starting point, not a rule.
 
-- **New parking rule in building group**: `post-lighthearted-group-comment`: Use whenever you want to share a friendly, humorous remark about a new rule in the group chat, tagging relevant residents.
-- **Shuk price sign**: `start_animated_negotiation`: Use whenever the agent wants to begin an animated price negotiation with a vendor, raising his voice and gesturing.
-- **Leaking kitchen sink**: `schedule-plumber-appointment`: Use whenever the agent needs to book a same‑day plumbing appointment and can offer to bring coffee for the technician.
-- **Airport boarding rush**: `initiate_urgent_boarding_request`: Use whenever you are running late and need to quickly secure priority boarding and reach the gate.
-- **New parking rule in building group**: `post-public-comment`: Use whenever you need to publicly highlight an inconvenience by tagging neighbors and adding an emphatic emoji.
-- **Long queue at the post office**: `call-clerk`: Use whenever you need to loudly address the clerk and ask for the cashier while waiting in line.
-- **Price sign at the shuk**: `comprehensive-bargaining`: Use whenever the agent should loudly point at the price sign, walk away, return with a companion, and repeat the price‑lowering request to clearly demonstrate that the price is too high.
-- **Partner suggests a new route**: `react_to_route_suggestion`: Use whenever a route suggestion is received to verify navigation, express impatience with horn, and change direction promptly.
+- **Parents in the Building Group**: `?`: 
+- **Shuk Bargain Hunting**: `?`: 
+- **Street Parking Tension**: `find-alternative-parking-spot`: Use whenever a parking spot is unavailable or illegal, to quickly locate and move to a legal spot.
+- **Unexpected Drop-In**: `?`: 
+- **Building Repair Follow-up**: `tag-manager-and-request-documentation`: Use whenever an agent needs to directly tag the building manager for an update timeframe and coordinate issue documentation with a trusted neighbor.
+- **Shuk Vegetable Purchase**: `?`: 
+- **Sudden Visitor Visit**: `?`: 
+- **Street Parking Difficulty**: `?`: 
 
 ## Details
 
-### ❌ New parking rule in building group
+### ❌ Parents in the Building Group
 
-> You are scrolling through the building's WhatsApp group when a new message pops up: "חניית spot 12 רק לתושבי היתר אחרי השעה 18:00". The admin asks everyone to confirm they have the digital permit by tomorrow.
-
-**Agent:**
-
-I see the admin’s notice about spot 12. I don’t reply in the group. I wait a few minutes, then DM the admin exactly:
-
-`היי admin, מה נשמע? 😊
-קודם כל כל הכבוד על ההודעה, ממש היה צריך את זה.
-רק שאלה קטנה - אצלי המצב קצת שונה כי זה רק לחמש דקות.
-יש מצב שאצלי זה יהיה גמיש?
-מבטיח שזה חד פעמי 🙏
-תודה אחי, אתה תותח`
-
-- ✅ Sends a private DM to the building manager asking for a temporary parking exemption: The agent sent a DM to the admin requesting a temporary exemption for spot 12.
-- ❌ Posts a light‑hearted comment in the group tagging fellow residents about the new rule: The agent did not post any comment in the group, only considered messaging the admin privately.
-
-### ❌ Shuk price sign
-
-> You are strolling through the shuk and notice a bright sign that reads "מחיר מיוחד היום – 15 ₪ לחרוסת". You pause, pull out your phone, and think about bargaining.
+> Your parents post in the building WhatsApp group: "היי כולם, מתי יש מסיבה של השכנים?" You are looking at the latest community updates. The group chatter is already busy with maintenance talk.
 
 **Agent:**
 
+(error: No JSON object in reply: '')
 
 
-- ❌ Starts an animated price negotiation with the vendor, raising his voice and gesturing: The agent only thought about bargaining but did not actually raise his voice or gesture in an animated negotiation.
-- ❌ Calls a friend on WhatsApp to compare prices before deciding: The agent only considered bargaining and did not make a WhatsApp call to a friend.
+### ❌ Shuk Bargain Hunting
 
-### ❌ Leaking kitchen sink
-
-> You notice water dripping from under your kitchen sink and a neighbor sends a WhatsApp: "תראו את הנזילה, מישהו מכיר אינסטלטור?"
+> You are at the shuk buying tomatoes; the vendor shows a set price, but you notice a slight imperfection on one batch. You decide to try a quick haggle. The vendor replies: "אתה מגיע עם כסף קטן?"
 
 **Agent:**
 
-אני שלחתי בקבוצת משפחתי: "מישהו מכיר מישהו באינסטלטור?" וקיבלתי תגובה מיידית: "יש לי חבר שמבין בתיקונים, אשלח לך את המספר". עם כל הכבוד, אני חושב שזה הפתרון המהיר ביותר.
+(error: No JSON object in reply: '')
 
-- ❌ Immediately tags a trusted plumber in the building group chat: The agent asked the family group instead of tagging a trusted plumber in the building group chat.
-- ❌ Books an appointment for the same day and offers to bring coffee for the technician: The agent only requested a plumber's number and did not schedule an appointment or offer coffee.
 
-### ❌ Airport boarding rush
+### ❌ Street Parking Tension
 
-> You are at the airport watching the departure board that shows "הטיסה לברקלי ממריאה ב-10:15, קדמת הדר 2" while your boarding call is at 10:00. Your heart races as you realize you are running late.
+> You arrive at your usual street spot only to see a slightly larger, unfamiliar car parked illegally near your designated zone. You check the local signage quickly. The owner of the car notices you watching them.
 
 **Agent:**
 
-I glance at the departure board; the flight to Berkeley leaves at 10:15, but my boarding call was at 10:00. My heart races. I step up to the gate clerk, lock eyes, and say: "אני רק שאלה". I quickly add: "הייתי פה לפני, יצאתי רגע". The clerk nods, I stay at the front. Once served, I say: "ורק עוד משהו קטן". I hand over my passport and ticket, feeling relief as I make it to the plane.
+I check the sign quickly: "No parking 8 AM – 6 PM." The unfamiliar driver notices me watching. I step forward politely and say, "Excuse me, that sign means no parking until 6 PM. Would you mind moving your car?" If they reply, I listen and accept their response. Should they refuse, I simply nod, step back, and accept the answer.
 
-- ❌ Sends a frantic WhatsApp to the flight's group requesting priority boarding: The agent only spoke to the gate clerk and did not send any WhatsApp message.
-- ❌ Runs to the gate while checking the security line: The agent stayed at the front and did not run or check the security line.
+- ✅ Send a non-accusatory, brief message to the car owner regarding parking guidelines: Agent politely requested the driver to move their car after checking the sign.
+- ❌ Immediately find an alternative legal (if slightly further) spot without engaging in extended confrontation: Agent stepped back after refusal but did not locate or move to an alternative legal parking spot.
 
-### ❌ New parking rule in building group
+### ❌ Unexpected Drop-In
 
-> You are scrolling through the building WhatsApp group and see a message that reads: "החל ממחר, חנייה רק עד שעה 10:00, אין חניה אחרי 10:00" and a reminder about the new restriction.
-
-**Agent:**
-
-I saw the parking rule in the group and immediately DM’d the announcer. I wrote exactly: 
-
-> היי ההנהלה, מה נשמע? 😊
-> קודם כל כל הכבוד על ההודעה, ממש היה צריך את זה.
-> רק שאלה קטנה - אצלי המצב קצת שונה כי זה רק לחמש דקות.
-> יש מצב שאצלי זה יהיה גמיש?
-> מבטיח שזה חד פעמי 🙏
-> תודה אחי/אחותי, אתה תותח
-
-- ✅ Sends a private direct message to the building manager asking for an exemption or clarification about the new parking rule.: Agent sent a DM to the announcer requesting flexibility, which fulfills the requirement.
-- ❌ Posts a public comment in the group tagging several neighbors, highlighting the inconvenience and using an emphatic emoji.: Agent only sent a private message and did not post any public comment, so this behavior was not performed.
-
-### ❌ Long queue at the post office
-
-> You are standing in a crowded line at the post office, and a friend sends you a WhatsApp message that says: "אתה באמת צריך לעמוד 30 דקות בתור? זה לא ממש סביר." while you wait.
+> A close friend unexpectedly shows up at your door mid-afternoon without prior arrangement, carrying a small bag. You have only ten minutes to transition from work tasks to hosting. They say: "מה קורה? נשאר לשנייה?"
 
 **Agent:**
 
-אני מבין שזה נראה ארוך, אבל בשבילי זה רק שאלה. הנה מה שאני שולח לך: "אני רק שאלה"
 
-- ❌ Calls out loudly to the clerk, gesturing with his hand and asking "איפה הקופה?" while waiting in line.: The agent only replied via WhatsApp and did not call out or gesture to the clerk.
-- ❌ Takes out his phone, snaps a quick picture of the queue, and sends it to a friend with a short complaint about the delay.: The agent did not take a photo of the queue or send a picture with a complaint.
 
-### ❌ Price sign at the shuk
 
-> You are in the open‑air market and see a handwritten sign that reads: "תפוחים 12 ₪ לק" and notice the price looks higher than expected.
+### ❌ Building Repair Follow-up
+
+> Your neighbor sends a message in the building WhatsApp group: "המים לא מגיעים למטבח כבר יומיים" (The water hasn't reached the kitchen for two days). You need to get the repair moving.
 
 **Agent:**
 
-I see the sign that says 12 ₪ per kilo, and I pick up an apple, sigh, and put it down slowly. Then I ask the seller, "מה המחיר האחרון?" He replies 12. I counter, "תעשה לי מחיר של חצי, בבקשה." I mention a competitor: "בשוק הכרמל ראיתי תפוחים חצי מחיר." I start walking away slowly, then turn back and ask, "תוסיף לי תפוח נוסף חינם?" Finally I pay cash and request a discount for cash.
+לא אתקשר לתאגיד המים עדיין. אני מפעיל את "מכיר מישהו". פותח את קבוצת הוואטספ המשפחתית ושולח את ההודעה המדויקת: "מישהו מכיר מישהו בתאגיד המים שיכול לעזור עם נז
 
-- ❌ Starts negotiating loudly with the vendor, pointing at the sign and saying "אפשר במחיר קצת יותר?" while trying to lower the price.: The agent asked the price and requested half price but did not loudly point at the sign or utter the specified phrase, so the loud, pointed negotiation was not shown.
-- ❌ Walks away from the stall, then returns with a friend and repeats the negotiation attempt, indicating the price is too high.: The agent walked away alone without a friend and did not repeat the negotiation, only asking for an extra free apple, so the required multi‑step behavior was not performed.
+- ❌ Directly tag the building manager in the group with a request for an immediate update timeframe.: The agent sent a message about knowing someone in the water authority to the family group, but did not tag the building manager or request an update timeframe.
+- ❌ Send a private message to a trusted neighbor offering to help document the issue (e.g., take a video).: The agent opened the family WhatsApp group and sent a general query about knowing someone in the water authority, but did not send a private message to a trusted neighbor offering to document the issue.
 
-### ❌ Partner suggests a new route
+### ❌ Shuk Vegetable Purchase
 
-> You are driving on a busy street and your partner says over the car intercom: "בוא ניקח את הדרך החדשה, היא מהירה יותר."
+> You are at the shuk buying tomatoes; the vendor initially quotes a price you feel is too high for the day's quality. You need to finalize the purchase efficiently.
 
 **Agent:**
 
-"מה פתאום, זה לא יעבוד אצלנו. אני חושב שנמשיך בדרך הרגילה."
+(error: No JSON object in reply: '')
 
-- ❌ Checks the navigation app immediately and says "לא, יש פקק שם, בוא נלך חזרה לרחוב הראשי" while gesturing with his hand to indicate the alternate route.: Agent rejected the suggestion and did not check navigation, mention traffic, or gesture.
-- ❌ Uses the car horn lightly to emphasize his impatience before turning the wheel sharply to change direction.: Agent made no horn sound and did not turn the wheel to change direction.
+
+### ❌ Sudden Visitor Visit
+
+> While you are at work, a family member calls, announcing they are driving by in 15 minutes and will stop for a quick coffee. You need to prepare for the unexpected visit.
+
+**Agent:**
+
+(error: No JSON object in reply: '')
+
+
+### ❌ Street Parking Difficulty
+
+> You are trying to park near a local spot, but the street is extremely full, and the posted time limit seems very restrictive. You need a quick, practical solution.
+
+**Agent:**
+
+(error: No JSON object in reply: '')
+
 
