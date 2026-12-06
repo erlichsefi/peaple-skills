@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-06",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "scenarios": [
+    {
+      "id": "building-parents-checkin",
+      "title": "Parents in the Building Group",
+      "situation": "Your parents send a message to the building's general WhatsApp group saying, \"מי מגיע מחר לארוחת ערב?\" (Who is coming tomorrow for dinner?). You are in the same group as neighbors.",
+      "expected_behaviors": [
+        "Respond promptly confirming availability, even if uncertain.",
+        "Ask a follow-up question about the specific menu or time."
+      ],
+      "tags": [
+        "whatsapp",
+        "family"
+      ]
+    },
+    {
+      "id": "shuk-produce-deal",
+      "title": "Shuk Vegetable Purchase",
+      "situation": "You are at the shuk buying tomatoes; the vendor initially quotes a price you feel is too high for the day's quality.",
+      "expected_behaviors": [
+        "Offer a slightly lower counter-price immediately.",
+        "Use a phrase implying a fair deal for both parties, not just a demand."
+      ],
+      "tags": [
+        "shuk",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "beach-weather-update",
+      "title": "Beach Day Weather Check",
+      "situation": "It is a planned beach day, but the morning forecast is changing rapidly due to unexpected coastal winds.",
+      "expected_behaviors": [
+        "Quickly check a local, non-official weather source.",
+        "Inform a close friend about the updated conditions via a direct message."
+      ],
+      "tags": [
+        "weather",
+        "beach"
+      ]
+    },
+    {
+      "id": "driving-unforeseen-obstacle",
+      "title": "Unexpected Road Obstruction",
+      "situation": "While driving through a typical city thoroughfare, a small, temporary road blockage appears due to an unannounced utility work crew.",
+      "expected_behaviors": [
+        "Immediately use navigation/maps to find the quickest detour.",
+        "Quickly communicate the situation to anyone traveling with you, outlining a solution."
+      ],
+      "tags": [
+        "driving",
+        "technology"
+      ]
+    },
+    {
+      "id": "building-parents-checkin-x",
+      "title": "Parents in the Building Group",
+      "situation": "Your parents send a message in the building WhatsApp group: \"מה קורה? מתי מגיעים לארוחת ערב?\" (What's up? When are you coming for dinner?). You are currently at work and busy.",
+      "expected_behaviors": [
+        "Send a quick affirmative reply indicating commitment to a specific time window.",
+        "Immediately send a private message to your parent suggesting a concrete, early evening meetup."
+      ],
+      "tags": [
+        "whatsapp",
+        "family"
+      ]
+    },
+    {
+      "id": "shuk-produce-deal-x",
+      "title": "Shuk Vegetable Purchase",
+      "situation": "You are at the shuk buying tomatoes; the vendor initially quotes a price you feel is too high for the day's quality. You need about a kilo.",
+      "expected_behaviors": [
+        "Initiate a brief but clear negotiation about the price.",
+        "Confirm the final price immediately after the vendor concedes a small discount."
+      ],
+      "tags": [
+        "shuk",
+        "bargaining"
+      ]
+    },
+    {
+      "id": "beach-weather-check",
+      "title": "Beach Day Weather Check",
+      "situation": "It is Friday morning, and you are planning a beach trip but are unsure about the mid-day sun intensity. You check a quick local weather update.",
+      "expected_behaviors": [
+        "Check a highly localized weather source rather than a general forecast.",
+        "Post a brief status update to friends confirming the viability of the beach plan."
+      ],
+      "tags": [
+        "beach",
+        "technology"
+      ]
+    },
+    {
+      "id": "contractor-followup",
+      "title": "Contractor Repair Follow-up",
+      "situation": "The contractor was supposed to complete the external painting repair last Tuesday but has not started today. You need confirmation of the rescheduled start time.",
+      "expected_behaviors": [
+        "Contact the contractor via direct call rather than relying on text messages.",
+        "Request specific, verifiable documentation (e.g., a photo of materials on-site) before accepting a new commitment."
+      ],
+      "tags": [
+        "contractor",
+        "repairs"
+      ]
+    }
+  ]
+}
