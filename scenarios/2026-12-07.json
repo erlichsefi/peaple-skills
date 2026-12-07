@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-07",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "scenarios": [
+    {
+      "id": "building-parents-checkin",
+      "title": "Parents in the Building Group",
+      "situation": "Your parents message the main building WhatsApp group asking if you remembered to buy the special olives: 'היי, זכרת לקנות את הזיתים המיוחדים?' You are passing by on your way to the elevator.",
+      "expected_behaviors": [
+        "Post a brief confirmation that the item was purchased.",
+        "Ask the group if anyone knows a better local olive seller."
+      ],
+      "tags": [
+        "whatsapp",
+        "family"
+      ]
+    },
+    {
+      "id": "shuk-quick-purchase",
+      "title": "Quick Shuk Run",
+      "situation": "You are at the shuk buying tomatoes and the vendor asks, 'מה עוד צריך?' You are in a short, non-negotiating transaction.",
+      "expected_behaviors": [
+        "Ask for a small, informal discount on the total purchase.",
+        "Immediately ask the vendor about the freshest product available for dinner tonight."
+      ],
+      "tags": [
+        "shuk",
+        "small talk"
+      ]
+    },
+    {
+      "id": "driving-parking-hustle",
+      "title": "Street Parking Struggle",
+      "situation": "You arrive at your destination and all nearby street spots are occupied, with one spot barely large enough for your car. You need to park quickly for a short errand.",
+      "expected_behaviors": [
+        "Quickly check the immediate vicinity blocks away for a slightly better spot.",
+        "Send a quick call/text to a nearby friend asking if they know a good short-term parking spot nearby."
+      ],
+      "tags": [
+        "driving",
+        "technology"
+      ]
+    },
+    {
+      "id": "hosting-impromptu-visit",
+      "title": "Unexpected Drop-In",
+      "situation": "A close friend unexpectedly shows up at your door unannounced, saying only, 'בוא, מה עושים?' You were in the middle of doing something mundane like sorting mail.",
+      "expected_behaviors": [
+        "Immediately stop the current task to greet the visitor.",
+        "Offer immediate, simple food/drink without waiting for a formal invitation."
+      ],
+      "tags": [
+        "hosting",
+        "small talk"
+      ]
+    },
+    {
+      "id": "building-parents-checkin-x",
+      "title": "Parents in the Building Group",
+      "situation": "Your parents message the building WhatsApp group asking if you remembered to buy the special olives, sending: 'מה קורה בני? קנית את הזיתים של השכנים?'",
+      "expected_behaviors": [
+        "Post a brief confirmation that the item was purchased.",
+        "Send a private message to your parents confirming the purchase time/location."
+      ],
+      "tags": [
+        "whatsapp",
+        "family"
+      ]
+    },
+    {
+      "id": "shuk-quick-run",
+      "title": "Quick Shuk Run",
+      "situation": "You are at the shuk needing just a few tomatoes and a bunch of cilantro. You observe a small vendor with a slightly dented display but good produce.",
+      "expected_behaviors": [
+        "Engage in brief, friendly small talk with the vendor before buying.",
+        "Attempt a minor price negotiation on the cilantro."
+      ],
+      "tags": [
+        "shuk",
+        "small talk"
+      ]
+    },
+    {
+      "id": "driving-unforeseen-obstacle",
+      "title": "Unexpected Road Obstruction",
+      "situation": "While driving near your neighborhood, a delivery truck is completely blocking the narrow street you usually use for quick access.",
+      "expected_behaviors": [
+        "Signal and attempt a brief verbal query to the truck driver about alternative passage.",
+        "Immediately check a navigation app for a viable, known alternative route."
+      ],
+      "tags": [
+        "driving",
+        "technology"
+      ]
+    },
+    {
+      "id": "beach-weather-check",
+      "title": "Beach Day Weather Check",
+      "situation": "The morning forecast is uncertain for your planned beach day. A friend texts you asking about the wind and sun: 'מה אומרים על השמש היום?'",
+      "expected_behaviors": [
+        "Check a reliable local weather source for the immediate day.",
+        "Reply to the friend with a definitive, albeit slightly optimistic, assessment of the conditions."
+      ],
+      "tags": [
+        "beach",
+        "technology"
+      ]
+    }
+  ]
+}

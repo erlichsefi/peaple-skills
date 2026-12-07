@@ -4,3 +4,4 @@ date,passed,total,skills,model,scenarios_file
 2026-12-03,0,8,9,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,scenarios/2026-12-03.json
 2026-12-05,0,8,9,nvidia/nemotron-3.5-lightning-30b-a3b,scenarios/2026-12-05.json
 2026-12-06,0,8,9,nvidia/nemotron-3.5-lightning-30b-a3b,scenarios/2026-12-06.json
+2026-12-07,0,8,9,nvidia/nemotron-3.5-bolt-e4b,scenarios/2026-12-07.json
